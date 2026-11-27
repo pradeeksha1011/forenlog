@@ -1,0 +1,5 @@
+# ForenLog - USB-Based Digital Forensic Log Collector
+# Core runtime uses Python 3.12+ standard library + Windows system APIs/utilities (wevtutil, ctypes, winreg).
+# Development, testing, and executable packaging dependencies:
+pytest>=8.0.0
+pyinstaller>=6.0.0

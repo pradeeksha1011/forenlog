@@ -1,0 +1,21 @@
+# Byte-compiled / Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyInstaller build artifacts (ForenLog.exe is built locally via build.bat)
+build/
+dist/
+*.spec
+
+# Testing / IDE caches
+.pytest_cache/
+.coverage
+htmlcov/
+.vscode/
+.idea/
+
+# Forensic output / temporary test evidence (never commit acquired logs)
+FORENLOG/
+*.evtx
+*.log
