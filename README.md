@@ -6,6 +6,12 @@
 
 ---
 
+## Application Screenshot
+
+![ForenLog Forensic Investigation Dashboard](screenshots/forenlog_dashboard.png)
+
+---
+
 ## Key Features
 
 - **Portable USB Execution**: Runs manually from a USB pen drive (`ForenLog.exe` via PyInstaller) with no Python installation required on the target Windows 10/11 laptop.
